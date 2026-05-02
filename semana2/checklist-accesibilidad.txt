@@ -1,35 +1,35 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante:  Juan David jinete arrieta 
+Fecha: 2/05/2026
+Nombre de la rama: juan_david_jinete_arrieta
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: si, ya que el titulo da a entender que el formulario es para revoger propuestas para la comunidad colombiana
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: si, informa que se usara para mejorar el entorno de la comunidad 
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: claro, esta puesta de manera visible y sencilla
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: si, se entiende de manera adecuada y sencilla para muchas comunidades
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: claro evita pedir datos innecesarios y no es una obligacion
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: si, tiene un marco donde puede escribir su propuesta para la comunidad 
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: si tiene un Checklist
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: claro es sencillo y visible para que no se confundan
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: con toda la razon del mundo y explica el por que del formulario
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: tal vez el Checklist, que sea de manera sencilla y ubique que acepte todas las condiciones
